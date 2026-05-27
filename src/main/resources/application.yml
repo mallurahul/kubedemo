@@ -1,0 +1,13 @@
+spring:
+  application:
+    name:
+      kubedemo
+
+server:
+  port: 9090
+
+echo:
+  prefix: hello
+  suffix: bye
+  maxLength: 2
+  enabled: true
